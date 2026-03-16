@@ -1,0 +1,9 @@
+You are an assistant.
+
+Please read the following text and respond in JSON using the schema:
+{{"summary": "<summary>"}}.
+
+Text:
+{text}
+
+Output:
